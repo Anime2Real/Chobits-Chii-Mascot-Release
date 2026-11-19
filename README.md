@@ -2,7 +2,7 @@
 	<img src="app/src/assets/chii-logo.webp" alt="Chii" width="120" height="120" />
 	<h1>Chobits-Chii-Mascot-Release</h1>
 	<p><b>叽～</b> 小叽的客户端发布页与安装包分发</p>
-	<p>Chobits 桌宠的公开发布渠道。本仓库承载 <b>Release 产物</b>（安装包与自动更新元数据），<code>app/</code> 为发布主页的页面源码，由 <b>GitHub Actions</b> 自动构建并部署到 <b>GitHub Pages</b>。出于服务器数据安全考虑，Mascot 客户端源码暂不开源。待完成完整安全评估后，我们将进行开源考虑。</p>
+	<p>Chobits 桌宠的公开发布渠道。本仓库承载 <b>Release 产物</b>（安装包与自动更新元数据），<code>app/</code> 为发布主页的页面源码，由 <b>GitHub Actions</b> 自动构建并部署到 <b>GitHub Pages</b>。出于服务器数据安全考虑，Mascot 客户端源码暂不公开。待完成完整安全评估后，我们将考虑公开源码。</p>
 	<p>
 		<a href="./README.md">简体中文</a> ｜ <a href="./README.ja.md">日本語</a> ｜ <a href="./README.en.md">English</a>
 	</p>
@@ -52,14 +52,15 @@
 
 ## ℹ️ 说明
 
-- 出于服务器数据安全考虑，Mascot 客户端源码暂不开源。待完成完整安全评估后，我们将进行开源考虑；本仓库用于公开发布安装包与自动更新元数据
+- 出于服务器数据安全考虑，Mascot 客户端源码暂不公开。待完成完整安全评估后，我们将考虑公开源码；本仓库用于公开发布安装包与自动更新元数据
 - 问题反馈请通过应用内渠道进行
 
 ## 📄 许可协议
 
-- **源码**：出于服务器数据安全考虑，Mascot 客户端源码暂不开源。待完成完整安全评估后，我们将进行开源考虑；在此之前，应用与发布页源码均未以开源许可证发布，保留所有权利
+- **源码**：出于服务器数据安全考虑，Mascot 客户端源码暂不公开。待完成完整安全评估后，我们将考虑公开源码；在此之前，应用与发布页源码均未以标准开源许可证发布，保留所有权利
 - **二进制分发渠道**：本仓库 Releases 上的安装包与自动更新元数据依据 [LICENSE](./LICENSE) 中的最终用户许可协议（EULA）发布——免费用于个人非商业用途，限制对安装包的再分发与逆向
-- **品牌素材**：Chobits 名称、Logo 与角色美术素材保留所有权利，商用需事先书面授权
+- **品牌素材**：Chobits 名称、Logo 与角色美术素材保留所有权利，商用需事先书面授权；详见 [ASSETS.md](./ASSETS.md)
+- **商业授权**：安装包、品牌素材或二次分发的商业使用需要单独授权，见 [COMMERCIAL.md](./COMMERCIAL.md)
 
 [LICENSE](./LICENSE) 为 Anime2Real 自写的最终用户许可协议（EULA，`Copyright (c) 2026 Anime2Real. All rights reserved.`），不是任何标准开源许可证；本 README 的表述以该文件为准。
 
