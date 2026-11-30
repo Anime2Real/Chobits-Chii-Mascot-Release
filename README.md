@@ -21,7 +21,7 @@
 
 > ⚠️ 注意：Chobits 及其角色的版权归 CLAMP 及相关权利方所有。本仓库分发的安装包依据 [LICENSE](./LICENSE) 中的最终用户许可协议（EULA）提供，仅限个人非商业用途，并禁止再分发与逆向工程。
 
-《人形电脑天使心》(Chobits) 中 **小叽 (Chii / ちぃ)** 角色的客户端发布页与安装包分发项目：本仓库是桌宠客户端 [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) 面向用户的分发出口——应用内的自动更新就指向这里的 Releases，发布主页源码在 `app/`；家族里的语音合成、人格对话、语音识别与 Live2D 模型分别由 [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS)、[Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM)、[Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR)、[Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) 承担。
+《人形电脑天使心》(Chobits) 中 **小叽 (Chii / ちぃ)** 角色的客户端发布页与安装包分发项目：本仓库是桌宠客户端 [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) 面向用户的分发出口——应用内的自动更新就指向这里的 Releases，发布主页源码在 `app/`；家族里的语音合成、人格对话、语音识别与 Live2D 模型分别由 [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS)、[Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM)、[Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR)、[Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) 承担。
 
 ## 🌿 分支总览
 
@@ -76,6 +76,6 @@
 - [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) — Live2D 模型与动作生成
 - [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) — 小叽声线 TTS（GPT-SoVITS / CosyVoice 两方案）
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — 小叽人格对话 / 翻译服务
-- [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) — 语音识别服务（批量 + 流式）
+- [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — 语音识别服务（批量 + 流式）
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — 实时语音对话 pipeline 编排
 - [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — 家族共享素材

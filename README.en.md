@@ -21,7 +21,7 @@
 
 > ⚠️ Note: copyright of Chobits and its characters belongs to CLAMP and the respective rights holders. The installers distributed here are provided under the End User License Agreement (EULA) in [LICENSE](./LICENSE) — personal, non-commercial use only, with redistribution and reverse engineering prohibited.
 
-A **Chii (ちぃ)** character project from the anime *Chobits*: the release page and installer distribution for the desktop mascot client. This repository is the user-facing distribution outlet for [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) — the in-app auto-update points at the Releases here, and the release page source lives in `app/`; speech synthesis, persona dialogue, speech recognition and the Live2D model are handled by [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS), [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM), [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) and [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) respectively.
+A **Chii (ちぃ)** character project from the anime *Chobits*: the release page and installer distribution for the desktop mascot client. This repository is the user-facing distribution outlet for [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) — the in-app auto-update points at the Releases here, and the release page source lives in `app/`; speech synthesis, persona dialogue, speech recognition and the Live2D model are handled by [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS), [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM), [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) and [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) respectively.
 
 ## 🌿 Branches
 
@@ -75,6 +75,6 @@ The app has built-in auto-updates, so you won't need to return to this page afte
 - [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) — Live2D models and motion generation
 - [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) — Chii voice TTS (GPT-SoVITS / CosyVoice approaches)
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — Chii persona dialogue / translation service
-- [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) — speech recognition service (batch + streaming)
+- [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — speech recognition service (batch + streaming)
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — real-time voice conversation pipeline orchestration
 - [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — shared family assets

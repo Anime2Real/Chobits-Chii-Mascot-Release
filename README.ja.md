@@ -21,7 +21,7 @@
 
 > ⚠️ 注意：Chobits および登場キャラクターの著作権は CLAMP および関連権利者に帰属します。本リポジトリで配布するインストーラーは [LICENSE](./LICENSE) のエンドユーザーライセンス契約（EULA）に基づいて提供され、個人的な非商用利用に限定されます。再配布およびリバースエンジニアリングは禁止されています。
 
-アニメ『ちょびっツ』(Chobits) に登場する **ちぃ (Chii)** をモデルにしたクライアントの配布ページ／インストーラー配信プロジェクトです。本リポジトリはデスクトップマスコットクライアント [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) のユーザー向けの配布窓口で、アプリ内の自動更新はここの Releases を参照し、配布ページのソースは `app/` にあります。ファミリー内の音声合成、人格チャット、音声認識、Live2D モデルは、それぞれ [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS)、[Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM)、[Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR)、[Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) が担当します。
+アニメ『ちょびっツ』(Chobits) に登場する **ちぃ (Chii)** をモデルにしたクライアントの配布ページ／インストーラー配信プロジェクトです。本リポジトリはデスクトップマスコットクライアント [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) のユーザー向けの配布窓口で、アプリ内の自動更新はここの Releases を参照し、配布ページのソースは `app/` にあります。ファミリー内の音声合成、人格チャット、音声認識、Live2D モデルは、それぞれ [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS)、[Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM)、[Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR)、[Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) が担当します。
 
 ## 🌿 ブランチ一覧
 
@@ -75,6 +75,6 @@
 - [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) — Live2D モデルとモーション生成
 - [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) — ちぃの声の TTS（GPT-SoVITS / CosyVoice の 2 方案）
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — ちぃの人格チャット / 翻訳サービス
-- [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) — 音声認識サービス（バッチ + ストリーミング）
+- [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — 音声認識サービス（バッチ + ストリーミング）
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — リアルタイム音声会話の pipeline 編成
 - [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — ファミリー共通のアセット
