@@ -77,4 +77,4 @@
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — ちぃの人格チャット / 翻訳サービス
 - [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — 音声認識サービス（バッチ + ストリーミング）
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — リアルタイム音声会話の pipeline 編成
-- [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — ファミリー共通のアセット
+- [Chobits-Resource](https://github.com/Anime2Real/Chobits-Resource) — ファミリー共通のアセット

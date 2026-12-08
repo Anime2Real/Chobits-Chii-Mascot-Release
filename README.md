@@ -78,4 +78,4 @@
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — 小叽人格对话 / 翻译服务
 - [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — 语音识别服务（批量 + 流式）
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — 实时语音对话 pipeline 编排
-- [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — 家族共享素材
+- [Chobits-Resource](https://github.com/Anime2Real/Chobits-Resource) — 家族共享素材

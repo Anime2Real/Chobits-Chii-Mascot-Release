@@ -77,4 +77,4 @@ The app has built-in auto-updates, so you won't need to return to this page afte
 - [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) — Chii persona dialogue / translation service
 - [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) — speech recognition service (batch + streaming)
 - [Chobits-Chii-Pipecat](https://github.com/Anime2Real/Chobits-Chii-Pipecat) — real-time voice conversation pipeline orchestration
-- [Chobits-Chii-Resource](https://github.com/Anime2Real/Chobits-Chii-Resource) — shared family assets
+- [Chobits-Resource](https://github.com/Anime2Real/Chobits-Resource) — shared family assets
