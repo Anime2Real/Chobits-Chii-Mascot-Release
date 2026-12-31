@@ -89,12 +89,6 @@ const zh = {
     emptyTitle: "暂时无法获取下载列表",
     emptyBody: "请稍后刷新，或从 GitHub 下载最新正式版。",
     emptyLink: "去 Releases 看看 ↗",
-    cards: [
-      { label: "macOS", sub: "Apple Silicon" },
-      { label: "macOS", sub: "Intel" },
-      { label: "Windows", sub: "10 / 11" },
-      { label: "Linux", sub: "Ubuntu" },
-    ],
   },
   music: {
     play: "播放音乐",
@@ -221,12 +215,6 @@ const ja: Dict = {
     emptyTitle: "ダウンロード一覧を取得できません",
     emptyBody: "再読み込みするか、GitHub から最新版をダウンロードしてください。",
     emptyLink: "Releases を見る ↗",
-    cards: [
-      { label: "macOS", sub: "Apple Silicon" },
-      { label: "macOS", sub: "Intel" },
-      { label: "Windows", sub: "10 / 11" },
-      { label: "Linux", sub: "Ubuntu" },
-    ],
   },
   music: {
     play: "音楽を再生",
@@ -351,12 +339,6 @@ const en: Dict = {
     emptyTitle: "Could not load downloads",
     emptyBody: "Refresh the page or get the latest release on GitHub.",
     emptyLink: "Go to Releases ↗",
-    cards: [
-      { label: "macOS", sub: "Apple Silicon" },
-      { label: "macOS", sub: "Intel" },
-      { label: "Windows", sub: "10 / 11" },
-      { label: "Linux", sub: "Ubuntu" },
-    ],
   },
   music: {
     play: "Play music",
