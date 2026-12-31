@@ -34,7 +34,7 @@
 
 前往发布主页下载最新版本（推荐）：
 
-**https://anime2real.github.io/Chobits-Chii-Mascot-Release/**
+**[anime2real.cn/mascot](https://anime2real.cn/mascot/)** · [GitHub Pages](https://anime2real.github.io/Chobits-Chii-Mascot-Release/)
 
 页面会按平台列出最新的安装包，也可以直接访问 [Releases](https://github.com/Anime2Real/Chobits-Chii-Mascot-Release/releases) 页面下载：
 
@@ -42,7 +42,8 @@
 |---|---|
 | macOS | `Chobits_<version>_darwin_arm64.dmg`（Apple Silicon）/ `Chobits_<version>_darwin_x64.dmg`（Intel） |
 | Windows | `Chobits_<version>_win32_x64.exe`（NSIS 安装包） |
-| Linux | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux x64 | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux ARM64 | `Chobits_<version>_linux_arm64.AppImage` / `Chobits_<version>_linux_arm64.deb` |
 
 > macOS 版本已经过 Apple 公证；Windows 安装包已完成代码签名（Certum）。若 SmartScreen 仍提示「Windows 已保护你的电脑」，请选择「更多信息 → 仍要运行」（新证书积累信誉后提示会消失）。
 

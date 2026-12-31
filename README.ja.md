@@ -34,7 +34,7 @@
 
 最新バージョンはリリースページからのダウンロードをおすすめします：
 
-**https://anime2real.github.io/Chobits-Chii-Mascot-Release/**
+**[anime2real.cn/mascot](https://anime2real.cn/mascot/)** · [GitHub Pages](https://anime2real.github.io/Chobits-Chii-Mascot-Release/)
 
 ページではプラットフォーム別に最新のインストーラーを一覧表示します。[Releases](https://github.com/Anime2Real/Chobits-Chii-Mascot-Release/releases) ページから直接ダウンロードすることもできます：
 
@@ -42,7 +42,8 @@
 |---|---|
 | macOS | `Chobits_<version>_darwin_arm64.dmg`（Apple Silicon）/ `Chobits_<version>_darwin_x64.dmg`（Intel） |
 | Windows | `Chobits_<version>_win32_x64.exe`（NSIS インストーラー） |
-| Linux | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux x64 | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux ARM64 | `Chobits_<version>_linux_arm64.AppImage` / `Chobits_<version>_linux_arm64.deb` |
 
 > macOS 版は Apple 公証済みです。Windows インストーラーはコード署名済みです（Certum）。SmartScreen に「Windows が PC を保護しました」と表示された場合は「詳細情報 → 実行」を選択してください（新しい証明書が評価を蓄積するにつれて表示されなくなります）。
 

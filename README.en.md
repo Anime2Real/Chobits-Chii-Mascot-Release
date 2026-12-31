@@ -34,7 +34,7 @@ A **Chii (ちぃ)** character project from the anime *Chobits*: the release page
 
 Download the latest version from the release page (recommended):
 
-**https://anime2real.github.io/Chobits-Chii-Mascot-Release/**
+**[anime2real.cn/mascot](https://anime2real.cn/mascot/)** · [GitHub Pages](https://anime2real.github.io/Chobits-Chii-Mascot-Release/)
 
 The page lists the latest installers for each platform. You can also download directly from the [Releases](https://github.com/Anime2Real/Chobits-Chii-Mascot-Release/releases) page:
 
@@ -42,7 +42,8 @@ The page lists the latest installers for each platform. You can also download di
 |---|---|
 | macOS | `Chobits_<version>_darwin_arm64.dmg` (Apple Silicon) / `Chobits_<version>_darwin_x64.dmg` (Intel) |
 | Windows | `Chobits_<version>_win32_x64.exe` (NSIS installer) |
-| Linux | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux x64 | `Chobits_<version>_linux_x86_64.AppImage` / `Chobits_<version>_linux_amd64.deb` |
+| Linux ARM64 | `Chobits_<version>_linux_arm64.AppImage` / `Chobits_<version>_linux_arm64.deb` |
 
 > The macOS build is notarized by Apple. The Windows installer is code-signed (Certum). If SmartScreen still shows "Windows protected your PC", choose "More info → Run anyway" (the prompt disappears as the new certificate builds reputation).
 
