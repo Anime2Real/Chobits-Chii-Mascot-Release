@@ -86,9 +86,8 @@ const zh = {
     loading: "寻找ちぃ中…",
     preparing: "准备中…",
     downloadBtn: "下载",
-    emptyTitle: "ちぃ 正在准备下载链接…",
-    emptyBody:
-      "正式包还没有放出。可以先去 GitHub Releases 蹲守最新进展，或者点 Star 第一时间收到通知。",
+    emptyTitle: "暂时无法获取下载列表",
+    emptyBody: "请稍后刷新，或从 GitHub 下载最新正式版。",
     emptyLink: "去 Releases 看看 ↗",
     cards: [
       { label: "macOS", sub: "Apple Silicon" },
@@ -219,9 +218,8 @@ const ja: Dict = {
     loading: "ちぃを探しています…",
     preparing: "準備中…",
     downloadBtn: "ダウンロード",
-    emptyTitle: "ちぃがダウンロードリンクを準備しています…",
-    emptyBody:
-      "正式版パッケージはまだ公開されていません。GitHub Releases で最新情報をチェックするか、Star を押して通知を受け取りましょう。",
+    emptyTitle: "ダウンロード一覧を取得できません",
+    emptyBody: "再読み込みするか、GitHub から最新版をダウンロードしてください。",
     emptyLink: "Releases を見る ↗",
     cards: [
       { label: "macOS", sub: "Apple Silicon" },
@@ -350,9 +348,8 @@ const en: Dict = {
     loading: "Looking for Chii…",
     preparing: "Preparing…",
     downloadBtn: "Download",
-    emptyTitle: "Chii is preparing the download links…",
-    emptyBody:
-      "The packages aren't available right now. Check GitHub Releases for the latest updates, or star the repo to get notified first.",
+    emptyTitle: "Could not load downloads",
+    emptyBody: "Refresh the page or get the latest release on GitHub.",
     emptyLink: "Go to Releases ↗",
     cards: [
       { label: "macOS", sub: "Apple Silicon" },
